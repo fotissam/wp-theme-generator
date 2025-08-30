@@ -1,0 +1,15 @@
+/*
+Theme Name: {{THEME_NAME}}
+Description: A modern WordPress theme with ACF blocks, SCSS support, and responsive design.
+Version: 1.0.0
+Author: Your Name
+Text Domain: {{THEME_SLUG}}
+Requires at least: 5.0
+Tested up to: 6.4
+Requires PHP: 7.4
+*/
+
+/* This file is generated from SCSS. Edit files in assets/scss/ instead. */
+
+/* Import compiled SCSS styles */
+@import url('assets/css/style.css');

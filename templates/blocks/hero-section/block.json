@@ -1,0 +1,19 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 3,
+    "name": "{{THEME_SLUG}}/hero-section",
+    "version": "1.0.0",
+    "title": "Hero Section",
+    "category": "design",
+    "icon": "cover-image",
+    "description": "A customizable hero section with background image, title, and CTA button.",
+    "keywords": ["hero", "banner", "cta"],
+    "acf": {
+        "mode": "preview",
+        "renderTemplate": "hero-section.php"
+    },
+    "supports": {
+        "align": ["full", "wide"],
+        "jsx": true
+    }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "wordpress-theme-generator",
+  "version": "1.0.0",
+  "description": "Advanced WordPress theme generator with ACF blocks, SCSS support, and plugin management",
+  "main": "wp-theme-generator.js",
+  "scripts": {
+    "setup": "node wp-setup.js",
+    "generate": "node wp-theme-generator.js",
+    "theme": "node wp-theme-generator.js"
+  },
+  "dependencies": {
+    "adm-zip": "^0.5.10",
+    "inquirer": "^9.2.12"
+  },
+  "keywords": [
+    "wordpress",
+    "theme-generator",
+    "acf",
+    "scss",
+    "blocks",
+    "automation"
+  ],
+  "author": "FOS Photography",
+  "license": "MIT"
+}
